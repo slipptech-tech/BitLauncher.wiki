@@ -1,54 +1,38 @@
 ### 🚀 BitLauncher Wiki
 
-* [[Home|🏠 Home]]
-* [[📦 Releases](https://github.com/slipptech-tech/BitLauncher/releases)](https://github.com/slipptech-tech/BitLauncher/releases)
-* [[⚡ Latest Updates](https://github.com/slipptech-tech/BitLauncher/commits)](https://github.com/slipptech-tech/BitLauncher/commits)
+* [🏠 **Home**](https://github.com/slipptech-tech/BitLauncher/wiki)
 
 ---
 
-### 📚 Navigation
+### 📚 Documentation
 
-<details open>
-<summary><b>🎮 Getting Started</b></summary>
-
-* [[Installation|📦 Installation]]
-* [[Getting Started|🚀 Getting Started]]
-* [[Configuration|⚙️ Configuration]]
-
-</details>
-
-<details open>
-<summary><b>🧩 Minecraft</b></summary>
-
-* [[Minecraft Version|🎮 Minecraft Versions]]
-* [[Fabric|🧵 Fabric]]
-* [[Mods|🧱 Mods]]
-
-</details>
-
-<details>
-<summary><b>🛠️ Troubleshooting</b></summary>
-
-* [[Troubleshooting|🔧 Troubleshooting]]
-* [[FAQ|❓ FAQ]]
-
-</details>
+* [⚙️ **Configuration**](https://github.com/slipptech-tech/BitLauncher/wiki/Configuration)
+* [🧵 **Fabric**](https://github.com/slipptech-tech/BitLauncher/wiki/Fabric)
+* [❓ **FAQ**](https://github.com/slipptech-tech/BitLauncher/wiki/FAQ)
+* [🚀 **Getting Started**](https://github.com/slipptech-tech/BitLauncher/wiki/Getting-Started)
+* [📦 **Installation**](https://github.com/slipptech-tech/BitLauncher/wiki/Installation)
+* [📜 **License**](https://github.com/slipptech-tech/BitLauncher/wiki/License)
+* [🎮 **Minecraft Version**](https://github.com/slipptech-tech/BitLauncher/wiki/Minecraft-Version)
+* [🧩 **Mods**](https://github.com/slipptech-tech/BitLauncher/wiki/Mods)
+* [🛠️ **Troubleshooting**](https://github.com/slipptech-tech/BitLauncher/wiki/Troubleshooting)
 
 ---
 
-### 🌐 Links
+### 🌐 Project
 
-* [[💻 Open Source](https://github.com/slipptech-tech/BitLauncher)](https://github.com/slipptech-tech/BitLauncher)
-* [[⭐ Source Code](https://github.com/slipptech-tech/BitLauncher)](https://github.com/slipptech-tech/BitLauncher)
-* [[📦 Download](https://github.com/slipptech-tech/BitLauncher/releases)](https://github.com/slipptech-tech/BitLauncher/releases)
-* [[🐛 Report a Bug](https://github.com/slipptech-tech/BitLauncher/issues/new)](https://github.com/slipptech-tech/BitLauncher/issues/new)
-* [[📋 All Issues](https://github.com/slipptech-tech/BitLauncher/issues)](https://github.com/slipptech-tech/BitLauncher/issues)
+* [💻 **Open Source**](https://github.com/slipptech-tech/BitLauncher)
+* [⭐ **Source Code**](https://github.com/slipptech-tech/BitLauncher)
+* [📦 **Download Releases**](https://github.com/slipptech-tech/BitLauncher/releases)
+* [🐛 **Report a Bug**](https://github.com/slipptech-tech/BitLauncher/issues/new)
+* [📋 **All Issues**](https://github.com/slipptech-tech/BitLauncher/issues)
 
 ---
 
-### 📜 Project
+### 📌 Quick Links
 
-* [[License|⚖️ License]]
+* [📖 **GitHub Wiki**](https://github.com/slipptech-tech/BitLauncher/wiki)
+* [📦 **Latest Release**](https://github.com/slipptech-tech/BitLauncher/releases/latest)
+* [📝 **Commit History**](https://github.com/slipptech-tech/BitLauncher/commits)
 
 ---
 
