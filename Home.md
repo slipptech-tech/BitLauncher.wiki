@@ -1,4 +1,6 @@
-BitLauncher Wiki
+<p align="center">
+  <img width="788" height="78" alt="BitLauncher-Wiki" src="https://github.com/user-attachments/assets/0ef7f8f6-5ef6-4f25-91f9-bce6abde715a" />
+</p>
 
 Welcome to the official BitLauncher Wiki!
 
