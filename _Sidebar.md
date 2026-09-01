@@ -1,8 +1,8 @@
 ### 🚀 BitLauncher Wiki
 
-* [[Home|Home]]
-* [📦 Releases](https://github.com/slipptech-tech/BitLauncher/releases)
-* [⚡ Latest Updates](https://github.com/slipptech-tech/BitLauncher/commits)
+* [[Home|🏠 Home]]
+* [[📦 Releases](https://github.com/slipptech-tech/BitLauncher/releases)](https://github.com/slipptech-tech/BitLauncher/releases)
+* [[⚡ Latest Updates](https://github.com/slipptech-tech/BitLauncher/commits)](https://github.com/slipptech-tech/BitLauncher/commits)
 
 ---
 
@@ -11,30 +11,46 @@
 <details open>
 <summary><b>🎮 Getting Started</b></summary>
 
-* [[Installation Guide|Installation]]
-* [[Java & Environment Setup|Java-Setup]]
-* [[First Launch|First-Launch]]
+* [[Installation|📦 Installation]]
+* [[Getting Started|🚀 Getting Started]]
+* [[Configuration|⚙️ Configuration]]
+
 </details>
 
 <details open>
-<summary><b>⚙️ Features & Config</b></summary>
+<summary><b>🧩 Minecraft</b></summary>
 
-* [[RAM Allocation|RAM-Settings]]
-* [[Mod Loaders Support|Mods-Guide]]
-* [[Custom Themes & UI|Themes]]
+* [[Minecraft Version|🎮 Minecraft Versions]]
+* [[Fabric|🧵 Fabric]]
+* [[Mods|🧱 Mods]]
+
 </details>
 
 <details>
 <summary><b>🛠️ Troubleshooting</b></summary>
 
-* [[Common Errors|Errors-FAQ]]
-* [[Crash Logs & Diagnostics|Logs-Guide]]
-* [[Performance Tweaks|FPS-Optimization]]
+* [[Troubleshooting|🔧 Troubleshooting]]
+* [[FAQ|❓ FAQ]]
+
 </details>
 
 ---
 
 ### 🌐 Links
-* [💬 Discord Server](https://discord.gg/)
-* [🐛 Report a Bug](https://github.com/slipptech-tech/BitLauncher/issues/new)
-* [⭐ Source Code](https://github.com/slipptech-tech/BitLauncher)
+
+* [[💻 Open Source](https://github.com/slipptech-tech/BitLauncher)](https://github.com/slipptech-tech/BitLauncher)
+* [[⭐ Source Code](https://github.com/slipptech-tech/BitLauncher)](https://github.com/slipptech-tech/BitLauncher)
+* [[📦 Download](https://github.com/slipptech-tech/BitLauncher/releases)](https://github.com/slipptech-tech/BitLauncher/releases)
+* [[🐛 Report a Bug](https://github.com/slipptech-tech/BitLauncher/issues/new)](https://github.com/slipptech-tech/BitLauncher/issues/new)
+* [[📋 All Issues](https://github.com/slipptech-tech/BitLauncher/issues)](https://github.com/slipptech-tech/BitLauncher/issues)
+
+---
+
+### 📜 Project
+
+* [[License|⚖️ License]]
+
+---
+
+**BitLauncher**
+*🐍 Open-source Minecraft Launcher*
