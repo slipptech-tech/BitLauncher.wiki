@@ -19,4 +19,10 @@ FAQ — Answers to frequently asked questions.
 
 GitHub Repository: [slipptech-tech/BitLauncher](https://github.com/slipptech-tech/BitLauncher)
 
-Releases: [Download BitLauncher]https://github.com/slipptech-tech/BitLauncher/releases
+<a href="https://github.com/slipptech-tech/BitLauncher/releases">
+        <img src="https://img.shields.io/badge/Download-Release-brightgreen?style=for-the-badge" alt="Download Release">
+      </a>
+    </td>
+  </tr>
+</table>
+  
